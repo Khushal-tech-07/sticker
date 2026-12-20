@@ -1,11 +1,56 @@
-<div align="center">
+# Sticker Clicker
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Generate die-cut stickers with Nano Banana 3 (`gemini-nano-banana-3`), apply them to interactive 3D objects or a spinning postcard rack, stick them onto the studio canvas, and export real-scale A4 PDF print sheets.
 
-  <h1>Built with AI Studio</h2>
+Built with React, TypeScript, Tailwind CSS, Three.js, Express, jsPDF, and `@google/genai`.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Prerequisites
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- Node.js 22+
+- A Google Gemini API key
 
-</div>
+## Setup
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Create a `.env` file from `.env.example` and add your Gemini API key:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+   Set `GEMINI_API_KEY` in `.env` (in Google AI Studio, this is injected automatically on the server).
+
+## Development
+
+Run the full-stack development server (Express API + Vite middleware on port 3000):
+
+```bash
+npm run dev
+```
+
+Then open `http://localhost:3000`.
+
+## Typecheck, Build & Production
+
+Typecheck:
+
+```bash
+npm run lint
+```
+
+Build frontend and Express server bundle:
+
+```bash
+npm run build
+```
+
+Start production server:
+
+```bash
+npm start
+```

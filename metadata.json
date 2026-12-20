@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sticker Clicker",
+  "description": "Generate die-cut stickers with Nano Banana 3, apply them to 3D objects or a spinning rack, and export printable A4 PDF sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
